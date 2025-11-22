@@ -1,1 +1,16 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/A9QViZSS)
+# Text Sentiment Analyzer 
+
+ <img src="./public/a.png" alt="Text Sentiment Analyzer Logo"/>
+  <img src="./public/c.png" alt="Text Sentiment Analyzer Logo"/>
+    <img src="./public/b.png" alt="Text Sentiment Analyzer Logo"/>
+
+
+
+### Installation and Setup
+
+```bash
+git clone https://github.com/localhost969/ps-2025.git
+cd ps-2025
+npm install
+npm run dev
+```
